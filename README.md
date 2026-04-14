@@ -1,4 +1,4 @@
-# Hyemi Ha
+# Hyemi Hah
 
 🐰 Hi! Welcome to my GitHub profile.
 
